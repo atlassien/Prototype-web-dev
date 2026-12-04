@@ -1,80 +1,26 @@
-🌐 PyQt5 Web Browser
+# Tiny Desktop Browser
 
-A simple desktop web browser built using Python and PyQt5.
-This browser includes navigation controls, a URL bar, and a bookmarks toolbar.
+A small desktop browser prototype built with Python, PyQt5, and QtWebEngine.
+It demonstrates navigation controls, an address bar, and a few bookmarks.
 
-📌 Features
+## Run locally on Windows
 
-✅ Load default homepage (Google)
+    python -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+    python -m pip install -r requirements.txt
+    python app.py
 
-⬅ Back button
+QtWebEngine may download a large dependency and can require a desktop session.
 
-➡ Forward button
+Run the URL helper tests with:
 
-🔄 Refresh button
+    python -m pytest
 
-🏠 Home button
+## Project structure
 
-🔎 URL address bar
+- app.py contains the Qt window and browser controls.
+- url_utils.py normalizes user-entered addresses.
+- tests/ covers URL validation without starting a GUI.
 
-⭐ Bookmarks toolbar with:
-
-PythonGeeks
-
-Facebook
-
-LinkedIn
-
-Instagram
-
-Twitter
-
-MNTI
-
-Google
-
-🛠 Technologies Used
-
-Python 3
-
-PyQt5
-
-QtWebEngine
-
-📂 Project Structure
-web dev.py
-README.md
-
-🚀 Installation
-1️⃣ Install Python
-
-Download and install Python from:
-https://www.python.org/
-
-2️⃣ Install Required Libraries
-
-Open Command Prompt / Terminal and run:
-
-pip install PyQt5
-pip install PyQtWebEngine
-
-▶ How to Run
-
-Navigate to the project folder and run:
-
-python "web dev.py"
-
-
-The browser window will open with Google as the homepage.
-
-🧠 How It Works
-
-QWebEngineView is used to render web pages.
-
-QToolBar is used for navigation and bookmarks.
-
-QLineEdit acts as the URL address bar.
-
-QAction is used to create buttons.
-
-The browser automatically adds https:// if no scheme is provided.# Prototype-web-dev
+This is an educational browser shell. It does not implement a security model,
+content filtering system, password manager, or privacy guarantees.
